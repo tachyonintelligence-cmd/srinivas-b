@@ -1,2 +1,5 @@
-# srinivas-b
-Digital visiting card — Srinivas B [cb:eb59215a-4763-435f-acb9-51ea7147212a]
+# Srinivas B — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/srinivas-b/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
